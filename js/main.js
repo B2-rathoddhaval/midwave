@@ -72,7 +72,7 @@
       'ab.v4t': 'Work as one team', 'ab.v4d': 'You talk directly to the people doing the work.',
       'ab.tlabel': '(03) The founder', 'ab.ttitle': 'The person behind Midwave',
       'ab.r1': 'Founder & CEO',
-      'ab.fbio': 'Abhi Rathod is a graphic designer and brand identity artist from Bhavnagar. Every Midwave project, from café brands to jewellery campaigns, is shaped by Abhi, from the first sketch to the final file.',
+      'ab.fbio': 'Abhi Rathod is the founder and CEO of Midwave, based in Bhavnagar. A designer at heart, Abhi leads the studio’s vision and growth and guides every project, from café brands and jewellery campaigns to CGI films, from the first idea to launch.',
       'ab.plabel': '(04) How we work',
       'ab.cta.t': 'Want to work with us?', 'ab.cta.d': 'Tell us about your business and goals. We will suggest the best next step.',
       /* contact page */
@@ -163,7 +163,7 @@
       'ab.v4t': 'એક ટીમ બનીને', 'ab.v4d': 'તમે સીધા કામ કરનાર લોકો સાથે વાત કરો છો.',
       'ab.tlabel': '(03) સ્થાપક', 'ab.ttitle': 'મિડવેવ પાછળની વ્યક્તિ',
       'ab.r1': 'સ્થાપક અને CEO',
-      'ab.fbio': 'અભિ રાઠોડ ભાવનગરના ગ્રાફિક ડિઝાઇનર અને બ્રાન્ડ આઇડેન્ટિટી આર્ટિસ્ટ છે. કાફે બ્રાન્ડથી લઈને જ્વેલરી કેમ્પેઇન સુધી, મિડવેવનો દરેક પ્રોજેક્ટ પહેલા સ્કેચથી છેલ્લી ફાઇલ સુધી અભિના હાથે આકાર લે છે.',
+      'ab.fbio': 'અભિ રાઠોડ ભાવનગર સ્થિત મિડવેવના સ્થાપક અને CEO છે. દિલથી ડિઝાઇનર એવા અભિ સ્ટુડિયોના વિઝન અને વિકાસનું નેતૃત્વ કરે છે, અને કાફે બ્રાન્ડ અને જ્વેલરી કેમ્પેઇનથી લઈને CGI ફિલ્મ સુધી, દરેક પ્રોજેક્ટને પહેલા વિચારથી લોન્ચ સુધી માર્ગદર્શન આપે છે.',
       'ab.plabel': '(04) અમે કેવી રીતે કામ કરીએ છીએ',
       'ab.cta.t': 'અમારી સાથે કામ કરવું છે?', 'ab.cta.d': 'તમારા વ્યવસાય અને લક્ષ્ય વિશે જણાવો. અમે આગળનું શ્રેષ્ઠ પગલું સૂચવીશું.',
       /* contact page */
