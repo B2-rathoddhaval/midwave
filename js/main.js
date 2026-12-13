@@ -51,7 +51,9 @@
       'work.p8': 'A retro diner brand for burgers and shakes, full of character.',
       'wk.r1': 'Branding · Social media · Creatives', 'wk.r2': 'Logo · Social media · Festive posts', 'wk.r3': 'Logo · Mascot · Menu · Packaging', 'wk.r4': 'Logo · Brand identity · Merch · Signage',
       'wk.r5': 'Logo · Mascot · Packaging · Stationery', 'wk.r6': 'Logo · Packaging · Storefront · Loyalty card', 'wk.r7': 'Logo · Packaging · Labels · Shopping bags', 'wk.r8': 'Logo · Mascot · Packaging · Stickers',
-      'wk.rlabel': '(02) In numbers', 'wk.rtitle': 'Our work in numbers',
+      'wk.vlabel': '(02) Reels', 'wk.vtitle': 'Short videos that stop the scroll', 'wk.vnote': 'Tap a reel to play it with sound.',
+      'wk.v1': 'Suvarna Bachat Yojana 2026', 'wk.v2': 'Two Rings, One Story', 'wk.v3': 'Emerald Necklace', 'wk.v4': 'Summer’s Sparkling Elegance', 'wk.v5': 'LaZure Face & Body Oil', 'wk.vb4': 'Natural diamond necklace',
+      'wk.rlabel': '(03) In numbers', 'wk.rtitle': 'Our work in numbers',
       'wk.n1': 'Brands in this portfolio', 'wk.n2': 'Complete brand identities',
       'wk.cta.t': 'Have a project in mind?', 'wk.cta.d': 'Tell us about it. We reply within one working day.',
       /* about page */
@@ -137,7 +139,9 @@
       'work.p8': 'બર્ગર અને શેક માટે મજેદાર રેટ્રો ડાઇનર બ્રાન્ડ.',
       'wk.r1': 'બ્રાન્ડિંગ · સોશિયલ મીડિયા · ક્રિએટિવ', 'wk.r2': 'લોગો · સોશિયલ મીડિયા · તહેવારની પોસ્ટ', 'wk.r3': 'લોગો · મેસ્કોટ · મેનુ · પેકેજિંગ', 'wk.r4': 'લોગો · બ્રાન્ડ ઓળખ · મર્ચ · સાઇનેજ',
       'wk.r5': 'લોગો · મેસ્કોટ · પેકેજિંગ · સ્ટેશનરી', 'wk.r6': 'લોગો · પેકેજિંગ · સ્ટોરફ્રન્ટ · લોયલ્ટી કાર્ડ', 'wk.r7': 'લોગો · પેકેજિંગ · લેબલ · શોપિંગ બેગ', 'wk.r8': 'લોગો · મેસ્કોટ · પેકેજિંગ · સ્ટીકર',
-      'wk.rlabel': '(02) આંકડા', 'wk.rtitle': 'આંકડામાં અમારું કામ',
+      'wk.vlabel': '(02) રીલ્સ', 'wk.vtitle': 'સ્ક્રોલ અટકાવે એવા નાના વીડિયો', 'wk.vnote': 'અવાજ સાથે જોવા માટે રીલ પર ટેપ કરો.',
+      'wk.v1': 'સુવર્ણ બચત યોજના 2026', 'wk.v2': 'બે રિંગ, એક વાર્તા', 'wk.v3': 'એમરલ્ડ નેકલેસ', 'wk.v4': 'ઉનાળાની ચમકતી ભવ્યતા', 'wk.v5': 'LaZure ફેસ અને બોડી ઓઇલ', 'wk.vb4': 'નેચરલ ડાયમંડ નેકલેસ',
+      'wk.rlabel': '(03) આંકડા', 'wk.rtitle': 'આંકડામાં અમારું કામ',
       'wk.n1': 'આ પોર્ટફોલિયોમાં બ્રાન્ડ', 'wk.n2': 'સંપૂર્ણ બ્રાન્ડ ઓળખ',
       'wk.cta.t': 'મનમાં કોઈ પ્રોજેક્ટ છે?', 'wk.cta.d': 'અમને જણાવો. અમે એક કામકાજના દિવસમાં જવાબ આપીએ છીએ.',
       /* about page */
@@ -376,6 +380,89 @@
         }, { threshold: 0.15 });
         document.querySelectorAll('#contact, .cta, .foot').forEach(function (el) { io.observe(el); });
       }
+    }
+  }
+
+  /* ---------- Work: reels (click to play with sound, one at a time) ---------- */
+  var reels = document.querySelectorAll('.reel');
+  reels.forEach(function (reel) {
+    var v = reel.querySelector('video'), btn = reel.querySelector('.reel__play');
+    if (!v || !btn) return;
+    btn.addEventListener('click', function () {
+      reel.classList.add('is-playing');
+      v.controls = true;
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+    });
+    v.addEventListener('play', function () {
+      reel.classList.add('is-playing');
+      reels.forEach(function (o) { var ov = o.querySelector('video'); if (o !== reel && ov && !ov.paused) ov.pause(); });
+    });
+    v.addEventListener('ended', function () {
+      reel.classList.remove('is-playing');
+      v.controls = false; v.load();
+    });
+  });
+
+  /* ---------- Work hero: the 3 photo cards fly away and the next 3 projects come in ---------- */
+  var stack = document.querySelector('.stack');
+  if (stack) {
+    var SET = [
+      ['koffeeco', 'Koffeeco'], ['foxy-brews', 'Foxy Brews'], ['metrix', 'Metrix'],
+      ['shreenatham', 'Shreenatham'], ['varni', 'Varni Diamonds'], ['mr-cosmo', 'Mr. Cosmo'],
+      ['bendito', 'Bendito'], ['sizzle-shack', 'Sizzle Shack']
+    ];
+    var cards = [].slice.call(stack.querySelectorAll('.stack__card'));
+    var first = 0, busy = false, hoverTimer = 0;
+    var canHover = window.matchMedia('(hover: hover)').matches;
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches || !cards[0].animate;
+    // where each card flies to when it leaves (left, up-right, down)
+    var OUT = ['translate(-320px,-40px) rotate(-28deg)', 'translate(300px,-260px) rotate(24deg)', 'translate(40px,320px) rotate(-14deg)'];
+
+    var pick = function (i) { return SET[(first + i) % SET.length]; };
+    var fill = function () {
+      cards.forEach(function (c, i) {
+        var p = pick(i);
+        c.querySelector('img').src = 'assets/work/' + p[0] + '-sm.jpg';
+        c.querySelector('figcaption').textContent = p[1];
+      });
+    };
+    // load the other project photos once the page has settled, so swaps never flash
+    window.addEventListener('load', function () {
+      setTimeout(function () { SET.forEach(function (p) { new Image().src = 'assets/work/' + p[0] + '-sm.jpg'; }); }, 1200);
+    });
+
+    var swap = function () {
+      if (busy) return;
+      busy = true;
+      first = (first + 3) % SET.length;
+      if (still) { fill(); busy = false; return; }
+      var from = cards.map(function (c) { var t = getComputedStyle(c).transform; return t === 'none' ? '' : t; });
+      var leaving = cards.map(function (c, i) {
+        return c.animate([
+          { transform: from[i], opacity: 1 },
+          { transform: from[i] + ' ' + OUT[i], opacity: 0 }
+        ], { duration: 460, delay: i * 60, easing: 'cubic-bezier(.5,0,.75,0)', fill: 'forwards' });
+      });
+      leaving[leaving.length - 1].onfinish = function () {
+        fill();
+        cards.forEach(function (c, i) {
+          leaving[i].cancel();
+          var to = getComputedStyle(c).transform; to = to === 'none' ? '' : to;
+          var a = c.animate([
+            { transform: to + ' translate(0,280px) rotate(16deg) scale(.7)', opacity: 0 },
+            { transform: to, opacity: 1 }
+          ], { duration: 640, delay: i * 90, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards' });
+          if (i === cards.length - 1) a.onfinish = function () { busy = false; };
+        });
+      };
+    };
+
+    if (canHover) {
+      // let the cards spread first, then swap once per hover
+      stack.addEventListener('mouseenter', function () { hoverTimer = setTimeout(swap, 650); });
+      stack.addEventListener('mouseleave', function () { clearTimeout(hoverTimer); });
+    } else {
+      stack.addEventListener('click', swap);
     }
   }
 
