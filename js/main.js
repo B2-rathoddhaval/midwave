@@ -12,7 +12,7 @@
       'hero.t1': 'We make brands', 'hero.t2': 'that make waves.',
       'hero.lead': 'Midwave designs brands, websites and campaigns for ambitious businesses — made simple, sharp and built to bring in leads.',
       'hero.cta1': 'Start a project', 'hero.cta2': 'See our work',
-      'mq1': 'Brand Identity', 'mq2': 'Web Design', 'mq3': 'Marketing', 'mq4': 'UI / UX', 'mq5': 'Mobile Apps',
+      'mq1': 'Brand Identity', 'mq2': 'Web Design', 'mq3': 'Marketing', 'mq4': 'UI / UX', 'mq5': 'Mobile Apps', 'mq6': 'CGI & Reels',
       'about.label': '(01) About',
       'about.s1': 'We are a small, hands-on team of designers, developers and marketers.',
       'about.s2': 'We build brands, websites and campaigns',
@@ -23,6 +23,7 @@
       'services.s2.t': 'Website Design & Development', 'services.s2.d': 'Fast, responsive websites built to turn visitors into enquiries.',
       'services.s3.t': 'Digital Marketing', 'services.s3.d': 'SEO, social and paid campaigns focused on measurable leads.',
       'services.s4.t': 'UI / UX & Apps', 'services.s4.d': 'Simple, user-friendly interfaces for web and mobile products.',
+      'services.s5.t': 'CGI, Video Production & Reels', 'services.s5.d': 'Product CGI, short brand films and scroll-stopping reels for Instagram and ads.', 'services.s5.see': 'See our reels →',
       'process.label': '(03) Process', 'process.title': 'From first call to launch',
       'process.1t': 'Discover', 'process.1d': 'We learn your business, your customers and your goals.',
       'process.2t': 'Design', 'process.2d': 'We shape the look and feel and share it with you early.',
@@ -40,9 +41,9 @@
       'contact.lead': 'Tell us a little about your project. We reply within one working day.',
       'contact.phone': 'Phone', 'contact.address': 'Address', 'contact.addr': 'Shop No. F8, Bapa Sitaram Heights, Near Shakti Mata Temple, Kaliyabid, Bhavnagar, Gujarat 364002',
       'form.name': 'Your name', 'form.email': 'Email', 'form.type': 'I need help with', 'form.msg': 'Project details',
-      'form.o.brand': 'Brand identity', 'form.o.web': 'Website', 'form.o.marketing': 'Marketing', 'form.o.other': 'Something else',
+      'form.o.brand': 'Brand identity', 'form.o.web': 'Website', 'form.o.marketing': 'Marketing', 'form.o.social': 'Social media', 'form.o.video': 'CGI, video & reels', 'form.o.other': 'Something else',
       'form.e.name': 'Please enter your name.', 'form.e.email': 'Please enter a valid email.', 'form.e.msg': 'Please tell us a little about your project.',
-      'form.send': 'Send message', 'form.ok': 'Thank you! We have received your message and will reply soon.',
+      'form.send': 'Send on WhatsApp', 'form.ok': 'Thank you! WhatsApp is opening with your message. Just tap Send and we will reply soon.',
       /* work page */
       'wk.kicker': 'Our work', 'wk.t1': 'Selected', 'wk.t2': 'work.',
       'wk.lead': 'Brand identities and social media we have built for cafés, jewellers, gyms and fashion labels. Every project starts with a conversation.',
@@ -51,7 +52,9 @@
       'work.p8': 'A retro diner brand for burgers and shakes, full of character.',
       'wk.r1': 'Branding · Social media · Creatives', 'wk.r2': 'Logo · Social media · Festive posts', 'wk.r3': 'Logo · Mascot · Menu · Packaging', 'wk.r4': 'Logo · Brand identity · Merch · Signage',
       'wk.r5': 'Logo · Mascot · Packaging · Stationery', 'wk.r6': 'Logo · Packaging · Storefront · Loyalty card', 'wk.r7': 'Logo · Packaging · Labels · Shopping bags', 'wk.r8': 'Logo · Mascot · Packaging · Stickers',
-      'wk.vlabel': '(02) Reels', 'wk.vtitle': 'Short videos that stop the scroll', 'wk.vnote': 'Tap a reel to play it with sound.',
+      'wk.vlabel': '(02) Reels & films', 'wk.vtitle': 'Short videos that stop the scroll', 'wk.vnote': 'Tap a reel or film to play it with sound.',
+      'wk.v6': 'Raw Boost Energy Drink', 'wk.v7': 'Where Ideas Meet Execution', 'wk.vb7': 'Midwave logo reveal',
+      'wk.f1': 'Lanka Dahan', 'wk.fb1': 'Midwave original · AI CGI short film', 'wk.ft1': 'Short film', 'wk.f2': 'Davat Jeera', 'wk.fb2': 'Davat Soft Drinks · CGI ad film', 'wk.ft2': 'Ad film',
       'wk.v1': 'Suvarna Bachat Yojana 2026', 'wk.v2': 'Two Rings, One Story', 'wk.v3': 'Emerald Necklace', 'wk.v4': 'Summer’s Sparkling Elegance', 'wk.v5': 'LaZure Face & Body Oil', 'wk.vb4': 'Natural diamond necklace',
       'wk.rlabel': '(03) In numbers', 'wk.rtitle': 'Our work in numbers',
       'wk.n1': 'Brands in this portfolio', 'wk.n2': 'Complete brand identities',
@@ -100,7 +103,7 @@
       'hero.t1': 'અમે બ્રાન્ડ બનાવીએ', 'hero.t2': 'જે લહેર સર્જે.',
       'hero.lead': 'મિડવેવ મહત્વાકાંક્ષી વ્યવસાયો માટે બ્રાન્ડ, વેબસાઇટ અને કેમ્પેઇન બનાવે છે — સરળ, ધારદાર અને ગ્રાહકો લાવે તેવા.',
       'hero.cta1': 'પ્રોજેક્ટ શરૂ કરો', 'hero.cta2': 'અમારું કામ જુઓ',
-      'mq1': 'બ્રાન્ડ આઇડેન્ટિટી', 'mq2': 'વેબ ડિઝાઇન', 'mq3': 'માર્કેટિંગ', 'mq4': 'UI / UX', 'mq5': 'મોબાઇલ એપ્સ',
+      'mq1': 'બ્રાન્ડ આઇડેન્ટિટી', 'mq2': 'વેબ ડિઝાઇન', 'mq3': 'માર્કેટિંગ', 'mq4': 'UI / UX', 'mq5': 'મોબાઇલ એપ્સ', 'mq6': 'CGI અને રીલ્સ',
       'about.label': '(01) અમારા વિશે',
       'about.s1': 'અમે ડિઝાઇનર, ડેવલપર અને માર્કેટરની નાની, મહેનતુ ટીમ છીએ.',
       'about.s2': 'અમે બ્રાન્ડ, વેબસાઇટ અને કેમ્પેઇન બનાવીએ છીએ',
@@ -111,6 +114,7 @@
       'services.s2.t': 'વેબસાઇટ ડિઝાઇન અને ડેવલપમેન્ટ', 'services.s2.d': 'ઝડપી અને રિસ્પોન્સિવ વેબસાઇટ, જે મુલાકાતીઓને પૂછપરછમાં ફેરવે.',
       'services.s3.t': 'ડિજિટલ માર્કેટિંગ', 'services.s3.d': 'SEO, સોશિયલ અને પેઇડ કેમ્પેઇન, જે માપી શકાય તેવા લીડ લાવે.',
       'services.s4.t': 'UI / UX અને એપ્સ', 'services.s4.d': 'વેબ અને મોબાઇલ પ્રોડક્ટ માટે સરળ અને વાપરવામાં સહેલા ઇન્ટરફેસ.',
+      'services.s5.t': 'CGI, વીડિયો પ્રોડક્શન અને રીલ્સ', 'services.s5.d': 'પ્રોડક્ટ CGI, નાની બ્રાન્ડ ફિલ્મ અને Instagram તથા જાહેરાત માટે સ્ક્રોલ અટકાવે એવી રીલ્સ.', 'services.s5.see': 'અમારી રીલ્સ જુઓ →',
       'process.label': '(03) પ્રક્રિયા', 'process.title': 'પહેલા કોલથી લોન્ચ સુધી',
       'process.1t': 'સમજ', 'process.1d': 'અમે તમારો વ્યવસાય, ગ્રાહકો અને લક્ષ્ય સમજીએ છીએ.',
       'process.2t': 'ડિઝાઇન', 'process.2d': 'અમે દેખાવ અને અનુભૂતિ તૈયાર કરી તમને વહેલા બતાવીએ છીએ.',
@@ -128,9 +132,9 @@
       'contact.lead': 'તમારા પ્રોજેક્ટ વિશે થોડું જણાવો. અમે એક કામકાજના દિવસમાં જવાબ આપીએ છીએ.',
       'contact.phone': 'ફોન', 'contact.address': 'સરનામું', 'contact.addr': 'શોપ નં. F8, બાપા સીતારામ હાઇટ્સ, શક્તિ માતા મંદિર પાસે, કાળિયાબીડ, ભાવનગર, ગુજરાત 364002',
       'form.name': 'તમારું નામ', 'form.email': 'ઈમેલ', 'form.type': 'મને આમાં મદદ જોઈએ છે', 'form.msg': 'પ્રોજેક્ટની વિગત',
-      'form.o.brand': 'બ્રાન્ડ આઇડેન્ટિટી', 'form.o.web': 'વેબસાઇટ', 'form.o.marketing': 'માર્કેટિંગ', 'form.o.other': 'બીજું કંઈક',
+      'form.o.brand': 'બ્રાન્ડ આઇડેન્ટિટી', 'form.o.web': 'વેબસાઇટ', 'form.o.marketing': 'માર્કેટિંગ', 'form.o.social': 'સોશિયલ મીડિયા', 'form.o.video': 'CGI, વીડિયો અને રીલ્સ', 'form.o.other': 'બીજું કંઈક',
       'form.e.name': 'કૃપા કરીને તમારું નામ લખો.', 'form.e.email': 'કૃપા કરીને સાચો ઈમેલ લખો.', 'form.e.msg': 'કૃપા કરીને પ્રોજેક્ટ વિશે થોડું લખો.',
-      'form.send': 'સંદેશ મોકલો', 'form.ok': 'આભાર! તમારો સંદેશ મળી ગયો છે, અમે જલદી જવાબ આપીશું.',
+      'form.send': 'WhatsApp પર મોકલો', 'form.ok': 'આભાર! તમારા સંદેશ સાથે WhatsApp ખૂલી રહ્યું છે. ફક્ત Send દબાવો, અમે જલદી જવાબ આપીશું.',
       /* work page */
       'wk.kicker': 'અમારું કામ', 'wk.t1': 'પસંદ કરેલું', 'wk.t2': 'કામ.',
       'wk.lead': 'કાફે, જ્વેલર્સ, જિમ અને ફેશન બ્રાન્ડ માટે અમે બનાવેલી બ્રાન્ડ ઓળખ અને સોશિયલ મીડિયા. દરેક પ્રોજેક્ટ એક વાતચીતથી શરૂ થાય છે.',
@@ -139,7 +143,9 @@
       'work.p8': 'બર્ગર અને શેક માટે મજેદાર રેટ્રો ડાઇનર બ્રાન્ડ.',
       'wk.r1': 'બ્રાન્ડિંગ · સોશિયલ મીડિયા · ક્રિએટિવ', 'wk.r2': 'લોગો · સોશિયલ મીડિયા · તહેવારની પોસ્ટ', 'wk.r3': 'લોગો · મેસ્કોટ · મેનુ · પેકેજિંગ', 'wk.r4': 'લોગો · બ્રાન્ડ ઓળખ · મર્ચ · સાઇનેજ',
       'wk.r5': 'લોગો · મેસ્કોટ · પેકેજિંગ · સ્ટેશનરી', 'wk.r6': 'લોગો · પેકેજિંગ · સ્ટોરફ્રન્ટ · લોયલ્ટી કાર્ડ', 'wk.r7': 'લોગો · પેકેજિંગ · લેબલ · શોપિંગ બેગ', 'wk.r8': 'લોગો · મેસ્કોટ · પેકેજિંગ · સ્ટીકર',
-      'wk.vlabel': '(02) રીલ્સ', 'wk.vtitle': 'સ્ક્રોલ અટકાવે એવા નાના વીડિયો', 'wk.vnote': 'અવાજ સાથે જોવા માટે રીલ પર ટેપ કરો.',
+      'wk.vlabel': '(02) રીલ્સ અને ફિલ્મ', 'wk.vtitle': 'સ્ક્રોલ અટકાવે એવા નાના વીડિયો', 'wk.vnote': 'અવાજ સાથે જોવા માટે રીલ કે ફિલ્મ પર ટેપ કરો.',
+      'wk.v6': 'Raw Boost એનર્જી ડ્રિંક', 'wk.v7': 'જ્યાં વિચારો અમલમાં ફેરવાય', 'wk.vb7': 'મિડવેવ લોગો રીવીલ',
+      'wk.f1': 'લંકા દહન', 'wk.fb1': 'મિડવેવ ઓરિજિનલ · AI CGI શોર્ટ ફિલ્મ', 'wk.ft1': 'શોર્ટ ફિલ્મ', 'wk.f2': 'દાવત જીરા', 'wk.fb2': 'દાવત સોફ્ટ ડ્રિંક્સ · CGI એડ ફિલ્મ', 'wk.ft2': 'એડ ફિલ્મ',
       'wk.v1': 'સુવર્ણ બચત યોજના 2026', 'wk.v2': 'બે રિંગ, એક વાર્તા', 'wk.v3': 'એમરલ્ડ નેકલેસ', 'wk.v4': 'ઉનાળાની ચમકતી ભવ્યતા', 'wk.v5': 'LaZure ફેસ અને બોડી ઓઇલ', 'wk.vb4': 'નેચરલ ડાયમંડ નેકલેસ',
       'wk.rlabel': '(03) આંકડા', 'wk.rtitle': 'આંકડામાં અમારું કામ',
       'wk.n1': 'આ પોર્ટફોલિયોમાં બ્રાન્ડ', 'wk.n2': 'સંપૂર્ણ બ્રાન્ડ ઓળખ',
@@ -350,7 +356,21 @@
     var g = check(form.message, form.message.value.trim().length > 4);
     ok.hidden = true;
     if (!(n && m && g)) { (form.querySelector('.is-bad input, .is-bad textarea') || form.name).focus(); return; }
-    /* TODO: connect to a real backend / email service. For now we only show a confirmation. */
+    // Build a WhatsApp message to Midwave from whatever fields this form has
+    var val = function (name) { var el = form.elements[name]; return el ? el.value.trim() : ''; };
+    var pickText = function (name) { var el = form.elements[name]; return el && el.selectedIndex > -1 ? el.options[el.selectedIndex].text.trim() : ''; };
+    var lines = ['Hello Midwave! New enquiry from the website:', ''];
+    var add = function (label, v) { if (v) lines.push('*' + label + ':* ' + v); };
+    add('Name', val('name'));
+    add('Email', val('email'));
+    add('Phone', val('phone'));
+    add('Company', val('company'));
+    add('Service', pickText('type'));
+    add('Budget', pickText('budget'));
+    lines.push('', '*Message:*', val('message'));
+    var url = 'https://wa.me/919974742545?text=' + encodeURIComponent(lines.join('\n'));
+    var win = window.open(url, '_blank');
+    if (win) win.opener = null; else window.location.href = url;  // popup blocked: open it here instead
     form.reset();
     ok.hidden = false;
   });
