@@ -1,0 +1,14 @@
+# Original source files (the site uses the web-ready copies in assets/)
+Abhi-Founder.png
+Midwave-header-logo.png
+logo-FAV.png
+
+# Private project notes
+MIDWAVE-PROJECT.md
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/

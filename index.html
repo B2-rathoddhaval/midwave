@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Midwave — We make brands that make waves</title>
+  <meta name="description" content="Midwave is a creative agency that designs brands, websites and campaigns that bring in real leads.">
+  <meta name="theme-color" content="#3366FF">
+
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Gujarati:wght@400;500;600;700;800&family=Archivo:wdth,wght@125,500;125,600;125,700;125,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- ============ SIDE RAIL (desktop) / TOP BAR (mobile) ============ -->
+  <header class="rail" id="rail">
+    <a href="#home" class="rail__logo" aria-label="Midwave — Home">
+      <img class="rail__icon" src="assets/icon.png" alt="" width="34" height="47">
+      <img class="rail__wide" src="assets/logo.png" alt="Midwave" width="150" height="25">
+    </a>
+
+    <nav class="rail__nav" id="menu" aria-label="Main">
+      <a href="#home" class="rail__link" data-nav="home" data-i18n="nav.home">Home</a>
+      <a href="work.html" class="rail__link" data-nav="work" data-i18n="nav.work">Work</a>
+      <a href="about.html" class="rail__link" data-nav="about" data-i18n="nav.about">About</a>
+      <a href="contact.html" class="rail__link" data-nav="contact" data-i18n="nav.contact">Contact</a>
+      <a href="contact.html" class="rail__start" data-i18n="cta.full">Start a project</a>
+    </nav>
+
+    <div class="rail__bottom">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" class="lang__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang__btn" data-lang="gu" aria-pressed="false">ગુ</button>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <a href="contact.html" class="fab" aria-label="Start a project">
+    <span><i data-i18n="cta.l1">Start a</i><i data-i18n="cta.l2">project</i></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+  </a>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" data-nav="home">
+      <img class="hero__mark" src="assets/icon.png" alt="" aria-hidden="true">
+      <a href="#home" class="hero__logo" aria-hidden="true" tabindex="-1"><img src="assets/logo.png" alt="" width="190" height="32"></a>
+
+      <div class="hero__body">
+        <p class="hero__kicker reveal" data-i18n="hero.kicker">Creative agency · Bhavnagar, Gujarat</p>
+        <h1 class="hero__title reveal">
+          <span data-i18n="hero.t1">We make brands</span>
+          <span class="ink" data-i18n="hero.t2">that make waves.</span>
+        </h1>
+        <div class="hero__foot reveal">
+          <p data-i18n="hero.lead">Midwave designs brands, websites and campaigns for ambitious businesses — made simple, sharp and built to bring in leads.</p>
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn--white" data-i18n="hero.cta1">Start a project</a>
+            <a href="work.html" class="btn btn--line" data-i18n="hero.cta2">See our work</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span data-i18n="mq1">Brand Identity</span><i>✦</i><span data-i18n="mq2">Web Design</span><i>✦</i><span data-i18n="mq3">Marketing</span><i>✦</i><span data-i18n="mq4">UI / UX</span><i>✦</i><span data-i18n="mq5">Mobile Apps</span><i>✦</i>
+        <span data-i18n="mq1">Brand Identity</span><i>✦</i><span data-i18n="mq2">Web Design</span><i>✦</i><span data-i18n="mq3">Marketing</span><i>✦</i><span data-i18n="mq4">UI / UX</span><i>✦</i><span data-i18n="mq5">Mobile Apps</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT: statement + numbers ============ -->
+    <section class="sec sec--cream" id="about" data-nav="about">
+      <div class="wrap">
+        <p class="label reveal" data-i18n="about.label">(01) About</p>
+        <p class="statement reveal">
+          <span data-i18n="about.s1">We are a small, hands-on team of designers, developers and marketers.</span>
+          <span class="hl" data-i18n="about.s2">We build brands, websites and campaigns</span>
+          <span data-i18n="about.s3">that look sharp, feel simple and bring in real leads.</span>
+        </p>
+
+        <ul class="numbers reveal">
+          <li><strong data-count="8" data-suffix="+">8+</strong><span data-i18n="stats.projects">Brands designed</span></li>
+          <li><strong data-count="4" data-suffix="">4</strong><span data-i18n="stats.clients">Industries served</span></li>
+          <li><strong>2026</strong><span data-i18n="stats.years">Year founded</span></li>
+          <li><strong>5.0<span class="star" aria-hidden="true">★</span></strong><span data-i18n="stats.retention">Google rating</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES: accordion ============ -->
+    <section class="sec sec--cream sec--flush" id="services" data-nav="about">
+      <div class="wrap">
+        <div class="sec__head reveal">
+          <p class="label" data-i18n="services.label">(02) Services</p>
+          <h2 class="h2" data-i18n="services.title">What we do</h2>
+        </div>
+
+        <div class="acc reveal" id="acc">
+          <div class="acc__item is-open">
+            <button type="button" class="acc__btn" aria-expanded="true" aria-controls="a1" id="b1">
+              <span class="acc__no">01</span><span class="acc__t" data-i18n="services.s1.t">Brand Identity</span><span class="acc__plus" aria-hidden="true"></span>
+            </button>
+            <div class="acc__panel" id="a1" role="region" aria-labelledby="b1">
+              <div><p data-i18n="services.s1.d">Logo, colours, voice and guidelines that make you instantly recognisable.</p>
+              <a href="#contact" class="link" data-i18n="services.ask">Ask about this →</a></div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button type="button" class="acc__btn" aria-expanded="false" aria-controls="a2" id="b2">
+              <span class="acc__no">02</span><span class="acc__t" data-i18n="services.s2.t">Website Design &amp; Development</span><span class="acc__plus" aria-hidden="true"></span>
+            </button>
+            <div class="acc__panel" id="a2" role="region" aria-labelledby="b2">
+              <div><p data-i18n="services.s2.d">Fast, responsive websites built to turn visitors into enquiries.</p>
+              <a href="#contact" class="link" data-i18n="services.ask">Ask about this →</a></div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button type="button" class="acc__btn" aria-expanded="false" aria-controls="a3" id="b3">
+              <span class="acc__no">03</span><span class="acc__t" data-i18n="services.s3.t">Digital Marketing</span><span class="acc__plus" aria-hidden="true"></span>
+            </button>
+            <div class="acc__panel" id="a3" role="region" aria-labelledby="b3">
+              <div><p data-i18n="services.s3.d">SEO, social and paid campaigns focused on measurable leads.</p>
+              <a href="#contact" class="link" data-i18n="services.ask">Ask about this →</a></div>
+            </div>
+          </div>
+          <div class="acc__item">
+            <button type="button" class="acc__btn" aria-expanded="false" aria-controls="a4" id="b4">
+              <span class="acc__no">04</span><span class="acc__t" data-i18n="services.s4.t">UI / UX &amp; Apps</span><span class="acc__plus" aria-hidden="true"></span>
+            </button>
+            <div class="acc__panel" id="a4" role="region" aria-labelledby="b4">
+              <div><p data-i18n="services.s4.d">Simple, user-friendly interfaces for web and mobile products.</p>
+              <a href="#contact" class="link" data-i18n="services.ask">Ask about this →</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="sec sec--cream sec--flush" id="process" data-nav="about">
+      <div class="wrap">
+        <div class="sec__head reveal">
+          <p class="label" data-i18n="process.label">(03) Process</p>
+          <h2 class="h2" data-i18n="process.title">From first call to launch</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal"><span class="step__no">01</span><h3 data-i18n="process.1t">Discover</h3><p data-i18n="process.1d">We learn your business, your customers and your goals.</p></li>
+          <li class="step reveal"><span class="step__no">02</span><h3 data-i18n="process.2t">Design</h3><p data-i18n="process.2d">We shape the look and feel and share it with you early.</p></li>
+          <li class="step reveal"><span class="step__no">03</span><h3 data-i18n="process.3t">Build</h3><p data-i18n="process.3d">We develop it fast, test it well and keep you updated.</p></li>
+          <li class="step reveal"><span class="step__no">04</span><h3 data-i18n="process.4t">Grow</h3><p data-i18n="process.4d">We launch, measure the results and keep improving.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WORK: list with hover preview ============ -->
+    <section class="sec sec--ink" id="work" data-nav="work">
+      <div class="wrap">
+        <div class="sec__head sec__head--row reveal">
+          <div>
+            <p class="label" data-i18n="work.label">(04) Selected work</p>
+            <h2 class="h2" data-i18n="work.title">Projects we are proud of</h2>
+          </div>
+          <div class="tabs" role="group" aria-label="Filter projects">
+            <button type="button" class="tab is-active" data-filter="all" data-i18n="work.f.all">All</button>
+            <button type="button" class="tab" data-filter="brand" data-i18n="work.f.brand">Branding</button>
+            <button type="button" class="tab" data-filter="social" data-i18n="work.f.social">Social media</button>
+          </div>
+        </div>
+
+        <ul class="rows" id="rows">
+          <li data-cat="social"><a href="work.html" class="row" data-img="assets/work/shreenatham-sm.jpg">
+            <img class="row__thumb" loading="lazy" src="assets/work/shreenatham-sm.jpg" alt="">
+            <span class="row__no">01</span>
+            <span class="row__main"><b>Shreenatham Jewellers</b><small data-i18n="work.p1">Brand identity and ongoing social media for a gold and silver jeweller in Bhavnagar.</small></span>
+            <span class="row__cat" data-i18n="work.f.social">Social media</span><span class="row__yr">2026</span><span class="row__go" aria-hidden="true">↗</span>
+          </a></li>
+          <li data-cat="social"><a href="work.html" class="row" data-img="assets/work/varni-sm.jpg">
+            <img class="row__thumb" loading="lazy" src="assets/work/varni-sm.jpg" alt="">
+            <span class="row__no">02</span>
+            <span class="row__main"><b>Varni Diamonds</b><small data-i18n="work.p2">Logo and luxury social media posts for a natural diamond and watch brand.</small></span>
+            <span class="row__cat" data-i18n="work.f.social">Social media</span><span class="row__yr">2026</span><span class="row__go" aria-hidden="true">↗</span>
+          </a></li>
+          <li data-cat="brand"><a href="work.html" class="row" data-img="assets/work/mr-cosmo-sm.jpg">
+            <img class="row__thumb" loading="lazy" src="assets/work/mr-cosmo-sm.jpg" alt="">
+            <span class="row__no">03</span>
+            <span class="row__main"><b>Mr. Cosmo</b><small data-i18n="work.p3">A playful café identity built around a dreamy, coffee-loving mascot.</small></span>
+            <span class="row__cat" data-i18n="work.f.brand">Branding</span><span class="row__yr">2025</span><span class="row__go" aria-hidden="true">↗</span>
+          </a></li>
+          <li data-cat="brand"><a href="work.html" class="row" data-img="assets/work/metrix-sm.jpg">
+            <img class="row__thumb" loading="lazy" src="assets/work/metrix-sm.jpg" alt="">
+            <span class="row__no">04</span>
+            <span class="row__main"><b>Metrix</b><small data-i18n="work.p4">A bold, tech-inspired identity for a performance gym.</small></span>
+            <span class="row__cat" data-i18n="work.f.brand">Branding</span><span class="row__yr">2025</span><span class="row__go" aria-hidden="true">↗</span>
+          </a></li>
+          <li data-cat="brand"><a href="work.html" class="row" data-img="assets/work/foxy-brews-sm.jpg">
+            <img class="row__thumb" loading="lazy" src="assets/work/foxy-brews-sm.jpg" alt="">
+            <span class="row__no">05</span>
+            <span class="row__main"><b>Foxy Brews</b><small data-i18n="work.p5">A warm café brand with a clever fox mascot and earthy colours.</small></span>
+            <span class="row__cat" data-i18n="work.f.brand">Branding</span><span class="row__yr">2025</span><span class="row__go" aria-hidden="true">↗</span>
+          </a></li>
+          <li data-cat="brand"><a href="work.html" class="row" data-img="assets/work/koffeeco-sm.jpg">
+            <img class="row__thumb" loading="lazy" src="assets/work/koffeeco-sm.jpg" alt="">
+            <span class="row__no">06</span>
+            <span class="row__main"><b>Koffeeco</b><small data-i18n="work.p6">A premium coffee shop brand in a bold signature pink.</small></span>
+            <span class="row__cat" data-i18n="work.f.brand">Branding</span><span class="row__yr">2025</span><span class="row__go" aria-hidden="true">↗</span>
+          </a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="sec sec--blue" id="contact" data-nav="contact">
+      <div class="wrap contact">
+        <div class="contact__txt reveal">
+          <p class="label label--w" data-i18n="contact.label">(05) Contact</p>
+          <h2 class="giant" data-i18n="contact.title">Let’s talk.</h2>
+          <p class="contact__lead" data-i18n="contact.lead">Tell us a little about your project. We reply within one working day.</p>
+          <a class="mail" href="mailto:hello.midwave@gmail.com">hello.midwave@gmail.com</a>
+          <ul class="info">
+            <li><span data-i18n="contact.phone">Phone</span><a href="tel:+919974742545">+91 99747 42545</a></li>
+            <li><span>WhatsApp</span><a href="https://wa.me/919974742545" target="_blank" rel="noopener">+91 99747 42545</a></li>
+            <li><span data-i18n="contact.address">Address</span><a href="https://www.google.com/maps?cid=1865373041319327413" target="_blank" rel="noopener" data-i18n="contact.addr">Shop No. F8, Bapa Sitaram Heights, Near Shakti Mata Temple, Kaliyabid, Bhavnagar, Gujarat 364002</a></li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="form" novalidate>
+          <div class="field">
+            <label for="f-name" data-i18n="form.name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+            <small class="err" data-i18n="form.e.name">Please enter your name.</small>
+          </div>
+          <div class="field">
+            <label for="f-email" data-i18n="form.email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+            <small class="err" data-i18n="form.e.email">Please enter a valid email.</small>
+          </div>
+          <div class="field">
+            <label for="f-type" data-i18n="form.type">I need help with</label>
+            <select id="f-type" name="type">
+              <option value="brand" data-i18n="form.o.brand">Brand identity</option>
+              <option value="web" data-i18n="form.o.web">Website</option>
+              <option value="marketing" data-i18n="form.o.marketing">Marketing</option>
+              <option value="other" data-i18n="form.o.other">Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-msg" data-i18n="form.msg">Project details</label>
+            <textarea id="f-msg" name="message" rows="4" required></textarea>
+            <small class="err" data-i18n="form.e.msg">Please tell us a little about your project.</small>
+          </div>
+          <button type="submit" class="btn btn--ink" data-i18n="form.send">Send message</button>
+          <p class="form__ok" id="form-ok" role="status" hidden data-i18n="form.ok">Thank you! We have received your message and will reply soon.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="foot">
+    <div class="wrap">
+      <img class="foot__logo" src="assets/logo.png" alt="Midwave" width="520" height="88">
+      <div class="foot__info">
+        <div>
+          <p class="foot__k" data-i18n="contact.address">Address</p>
+          <a href="https://www.google.com/maps?cid=1865373041319327413" target="_blank" rel="noopener" data-i18n="contact.addr">Shop No. F8, Bapa Sitaram Heights, Near Shakti Mata Temple, Kaliyabid, Bhavnagar, Gujarat 364002</a>
+        </div>
+        <div>
+          <p class="foot__k" data-i18n="nav.contact">Contact</p>
+          <a href="mailto:hello.midwave@gmail.com">hello.midwave@gmail.com</a>
+          <a href="tel:+919974742545">+91 99747 42545</a>
+          <a href="https://wa.me/919974742545" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <div>
+          <p class="foot__k" data-i18n="ct.social">Follow us</p>
+          <a href="https://www.instagram.com/midwave.co/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.linkedin.com/company/midwave-co/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="foot__row">
+        <p data-i18n="foot.t">Brands, websites and campaigns that make waves.</p>
+        <nav aria-label="Footer">
+          <a href="#home" data-i18n="nav.home">Home</a>
+          <a href="#work" data-i18n="nav.work">Work</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <p>© <span id="year">2026</span> Midwave. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- cursor-following image for the work list -->
+  <div class="peek" id="peek" aria-hidden="true"><img alt=""></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

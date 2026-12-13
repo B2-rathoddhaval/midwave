@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Work — Midwave</title>
+  <meta name="description" content="Selected brand, website and marketing projects by Midwave.">
+  <meta name="theme-color" content="#3366FF">
+
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Gujarati:wght@400;500;600;700;800&family=Archivo:wdth,wght@125,500;125,600;125,700;125,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="work">
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- ============ SIDE RAIL (desktop) / TOP BAR (mobile) ============ -->
+  <header class="rail" id="rail">
+    <a href="index.html" class="rail__logo" aria-label="Midwave — Home">
+      <img class="rail__icon" src="assets/icon.png" alt="" width="34" height="47">
+      <img class="rail__wide" src="assets/logo.png" alt="Midwave" width="150" height="25">
+    </a>
+
+    <nav class="rail__nav" id="menu" aria-label="Main">
+      <a href="index.html" class="rail__link" data-nav="home" data-i18n="nav.home">Home</a>
+      <a href="work.html" class="rail__link" aria-current="page" data-nav="work" data-i18n="nav.work">Work</a>
+      <a href="about.html" class="rail__link" data-nav="about" data-i18n="nav.about">About</a>
+      <a href="contact.html" class="rail__link" data-nav="contact" data-i18n="nav.contact">Contact</a>
+      <a href="contact.html" class="rail__start" data-i18n="cta.full">Start a project</a>
+    </nav>
+
+    <div class="rail__bottom">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" class="lang__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang__btn" data-lang="gu" aria-pressed="false">ગુ</button>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <a href="contact.html" class="fab" aria-label="Start a project">
+    <span><i data-i18n="cta.l1">Start a</i><i data-i18n="cta.l2">project</i></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+  </a>
+
+  <main id="main">
+
+    <!-- ============ PAGE HERO ============ -->
+    <section class="hero hero--page hero--work" id="top" data-nav="work">
+      <a href="index.html" class="hero__logo" aria-hidden="true" tabindex="-1"><img src="assets/logo.png" alt="" width="190" height="32"></a>
+      <div class="hero__split">
+        <div class="hero__text">
+          <p class="hero__kicker reveal" data-i18n="wk.kicker">Our work</p>
+          <h1 class="hero__title reveal">
+            <span data-i18n="wk.t1">Selected</span>
+            <span class="ink" data-i18n="wk.t2">work.</span>
+          </h1>
+          <p class="hero__lead reveal" data-i18n="wk.lead">Brand identities and social media we have built for cafés, jewellers, gyms and fashion labels. Every project starts with a conversation.</p>
+          <p class="hero__count reveal"><b id="count">08</b> <span data-i18n="wk.projects">projects</span></p>
+        </div>
+        <div class="stack reveal" aria-hidden="true">
+          <figure class="stack__card stack__card--1"><img src="assets/work/koffeeco-sm.jpg" alt=""><figcaption>Koffeeco</figcaption></figure>
+          <figure class="stack__card stack__card--2"><img src="assets/work/foxy-brews-sm.jpg" alt=""><figcaption>Foxy Brews</figcaption></figure>
+          <figure class="stack__card stack__card--3"><img src="assets/work/metrix-sm.jpg" alt=""><figcaption>Metrix</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECT GRID ============ -->
+    <section class="sec sec--cream" id="projects" data-nav="work">
+      <div class="wrap">
+        <div class="sec__head sec__head--row reveal">
+          <p class="label" data-i18n="wk.label">(01) All projects</p>
+          <div class="tabs tabs--ink" role="group" aria-label="Filter projects">
+            <button type="button" class="tab is-active" data-filter="all" data-i18n="work.f.all">All</button>
+            <button type="button" class="tab" data-filter="brand" data-i18n="work.f.brand">Branding</button>
+            <button type="button" class="tab" data-filter="social" data-i18n="work.f.social">Social media</button>
+          </div>
+        </div>
+
+        <div class="pgrid" id="cards">
+          <article class="pcard reveal" data-cat="social">
+            <div class="pcard__img">
+              <img loading="lazy" src="assets/work/shreenatham.jpg" width="1400" height="963" alt="Shreenatham Jewellers — Social media project by Midwave">
+              <span class="pcard__cat" data-i18n="work.f.social">Social media</span>
+              <span class="pcard__no">01</span>
+            </div>
+            <div class="pcard__body">
+              <div class="pcard__top"><h3>Shreenatham Jewellers</h3><span class="pcard__yr">2026</span></div>
+              <p data-i18n="work.p1">Brand identity and ongoing social media for a gold and silver jeweller in Bhavnagar.</p>
+              <div class="pcard__res"><span data-i18n="wk.res">What we did</span><b data-i18n="wk.r1">Branding · Social media · Creatives</b></div>
+              <a href="contact.html" class="link" data-i18n="wk.similar">Start a similar project →</a>
+            </div>
+          </article>
+          <article class="pcard reveal" data-cat="social">
+            <div class="pcard__img">
+              <img loading="lazy" src="assets/work/varni.jpg" width="1400" height="963" alt="Varni Diamonds — Social media project by Midwave">
+              <span class="pcard__cat" data-i18n="work.f.social">Social media</span>
+              <span class="pcard__no">02</span>
+            </div>
+            <div class="pcard__body">
+              <div class="pcard__top"><h3>Varni Diamonds</h3><span class="pcard__yr">2026</span></div>
+              <p data-i18n="work.p2">Logo and luxury social media posts for a natural diamond and watch brand.</p>
+              <div class="pcard__res"><span data-i18n="wk.res">What we did</span><b data-i18n="wk.r2">Logo · Social media · Festive posts</b></div>
+              <a href="contact.html" class="link" data-i18n="wk.similar">Start a similar project →</a>
+            </div>
+          </article>
+          <article class="pcard reveal" data-cat="brand">
+            <div class="pcard__img">
+              <img loading="lazy" src="assets/work/mr-cosmo.jpg" width="1400" height="963" alt="Mr. Cosmo — Branding project by Midwave">
+              <span class="pcard__cat" data-i18n="work.f.brand">Branding</span>
+              <span class="pcard__no">03</span>
+            </div>
+            <div class="pcard__body">
+              <div class="pcard__top"><h3>Mr. Cosmo</h3><span class="pcard__yr">2025</span></div>
+              <p data-i18n="work.p3">A playful café identity built around a dreamy, coffee-loving mascot.</p>
+              <div class="pcard__res"><span data-i18n="wk.res">What we did</span><b data-i18n="wk.r3">Logo · Mascot · Menu · Packaging</b></div>
+              <a href="contact.html" class="link" data-i18n="wk.similar">Start a similar project →</a>
+            </div>
+          </article>
+          <article class="pcard reveal" data-cat="brand">
+            <div class="pcard__img">
+              <img loading="lazy" src="assets/work/metrix.jpg" width="1400" height="963" alt="Metrix — Branding project by Midwave">
+              <span class="pcard__cat" data-i18n="work.f.brand">Branding</span>
+              <span class="pcard__no">04</span>
+            </div>
+            <div class="pcard__body">
+              <div class="pcard__top"><h3>Metrix</h3><span class="pcard__yr">2025</span></div>
+              <p data-i18n="work.p4">A bold, tech-inspired identity for a performance gym.</p>
+              <div class="pcard__res"><span data-i18n="wk.res">What we did</span><b data-i18n="wk.r4">Logo · Brand identity · Merch · Signage</b></div>
+              <a href="contact.html" class="link" data-i18n="wk.similar">Start a similar project →</a>
+            </div>
+          </article>
+          <article class="pcard reveal" data-cat="brand">
+            <div class="pcard__img">
+              <img loading="lazy" src="assets/work/foxy-brews.jpg" width="1400" height="963" alt="Foxy Brews — Branding project by Midwave">
+              <span class="pcard__cat" data-i18n="work.f.brand">Branding</span>
+              <span class="pcard__no">05</span>
+            </div>
+            <div class="pcard__body">
+              <div class="pcard__top"><h3>Foxy Brews</h3><span class="pcard__yr">2025</span></div>
+              <p data-i18n="work.p5">A warm café brand with a clever fox mascot and earthy colours.</p>
+              <div class="pcard__res"><span data-i18n="wk.res">What we did</span><b data-i18n="wk.r5">Logo · Mascot · Packaging · Stationery</b></div>
+              <a href="contact.html" class="link" data-i18n="wk.similar">Start a similar project →</a>
+            </div>
+          </article>
+          <article class="pcard reveal" data-cat="brand">
+            <div class="pcard__img">
+              <img loading="lazy" src="assets/work/koffeeco.jpg" width="1400" height="963" alt="Koffeeco — Branding project by Midwave">
+              <span class="pcard__cat" data-i18n="work.f.brand">Branding</span>
+              <span class="pcard__no">06</span>
+            </div>
+            <div class="pcard__body">
+              <div class="pcard__top"><h3>Koffeeco</h3><span class="pcard__yr">2025</span></div>
+              <p data-i18n="work.p6">A premium coffee shop brand in a bold signature pink.</p>
+              <div class="pcard__res"><span data-i18n="wk.res">What we did</span><b data-i18n="wk.r6">Logo · Packaging · Storefront · Loyalty card</b></div>
+              <a href="contact.html" class="link" data-i18n="wk.similar">Start a similar project →</a>
+            </div>
+          </article>
+          <article class="pcard reveal" data-cat="brand">
+            <div class="pcard__img">
+              <img loading="lazy" src="assets/work/bendito.jpg" width="1400" height="963" alt="Bendito — Branding project by Midwave">
+              <span class="pcard__cat" data-i18n="work.f.brand">Branding</span>
+              <span class="pcard__no">07</span>
+            </div>
+            <div class="pcard__body">
+              <div class="pcard__top"><h3>Bendito</h3><span class="pcard__yr">2025</span></div>
+              <p data-i18n="work.p7">A refined identity for a premium fashion house.</p>
+              <div class="pcard__res"><span data-i18n="wk.res">What we did</span><b data-i18n="wk.r7">Logo · Packaging · Labels · Shopping bags</b></div>
+              <a href="contact.html" class="link" data-i18n="wk.similar">Start a similar project →</a>
+            </div>
+          </article>
+          <article class="pcard reveal" data-cat="brand">
+            <div class="pcard__img">
+              <img loading="lazy" src="assets/work/sizzle-shack.jpg" width="1400" height="963" alt="Sizzle Shack — Branding project by Midwave">
+              <span class="pcard__cat" data-i18n="work.f.brand">Branding</span>
+              <span class="pcard__no">08</span>
+            </div>
+            <div class="pcard__body">
+              <div class="pcard__top"><h3>Sizzle Shack</h3><span class="pcard__yr">2025</span></div>
+              <p data-i18n="work.p8">A retro diner brand for burgers and shakes, full of character.</p>
+              <div class="pcard__res"><span data-i18n="wk.res">What we did</span><b data-i18n="wk.r8">Logo · Mascot · Packaging · Stickers</b></div>
+              <a href="contact.html" class="link" data-i18n="wk.similar">Start a similar project →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESULTS ============ -->
+    <section class="sec sec--cream sec--flush" id="results" data-nav="work">
+      <div class="wrap">
+        <div class="sec__head reveal">
+          <p class="label" data-i18n="wk.rlabel">(02) In numbers</p>
+          <h2 class="h2" data-i18n="wk.rtitle">Our work in numbers</h2>
+        </div>
+        <ul class="numbers numbers--top reveal">
+          <li><strong data-count="8" data-suffix="">8</strong><span data-i18n="wk.n1">Brands in this portfolio</span></li>
+          <li><strong data-count="6" data-suffix="">6</strong><span data-i18n="wk.n2">Complete brand identities</span></li>
+          <li><strong>5.0<span class="star" aria-hidden="true">★</span></strong><span data-i18n="stats.retention">Google rating</span></li>
+          <li><strong data-count="4" data-suffix="">4</strong><span data-i18n="stats.clients">Industries served</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="sec sec--blue cta" data-nav="work">
+      <div class="wrap cta__in reveal">
+        <h2 class="giant giant--md" data-i18n="wk.cta.t">Have a project in mind?</h2>
+        <div>
+          <p data-i18n="wk.cta.d">Tell us about it. We reply within one working day.</p>
+          <a href="contact.html" class="btn btn--white" data-i18n="hero.cta1">Start a project</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="foot">
+    <div class="wrap">
+      <img class="foot__logo" src="assets/logo.png" alt="Midwave" width="520" height="88">
+      <div class="foot__info">
+        <div>
+          <p class="foot__k" data-i18n="contact.address">Address</p>
+          <a href="https://www.google.com/maps?cid=1865373041319327413" target="_blank" rel="noopener" data-i18n="contact.addr">Shop No. F8, Bapa Sitaram Heights, Near Shakti Mata Temple, Kaliyabid, Bhavnagar, Gujarat 364002</a>
+        </div>
+        <div>
+          <p class="foot__k" data-i18n="nav.contact">Contact</p>
+          <a href="mailto:hello.midwave@gmail.com">hello.midwave@gmail.com</a>
+          <a href="tel:+919974742545">+91 99747 42545</a>
+          <a href="https://wa.me/919974742545" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <div>
+          <p class="foot__k" data-i18n="ct.social">Follow us</p>
+          <a href="https://www.instagram.com/midwave.co/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.linkedin.com/company/midwave-co/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="foot__row">
+        <p data-i18n="foot.t">Brands, websites and campaigns that make waves.</p>
+        <nav aria-label="Footer">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="work.html" data-i18n="nav.work">Work</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <p>© <span id="year">2026</span> Midwave. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Midwave</title>
+  <meta name="description" content="Meet Midwave: a creative team from Bhavnagar, Gujarat building brands, websites and campaigns.">
+  <meta name="theme-color" content="#3366FF">
+
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Gujarati:wght@400;500;600;700;800&family=Archivo:wdth,wght@125,500;125,600;125,700;125,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="about">
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- ============ SIDE RAIL (desktop) / TOP BAR (mobile) ============ -->
+  <header class="rail" id="rail">
+    <a href="index.html" class="rail__logo" aria-label="Midwave — Home">
+      <img class="rail__icon" src="assets/icon.png" alt="" width="34" height="47">
+      <img class="rail__wide" src="assets/logo.png" alt="Midwave" width="150" height="25">
+    </a>
+
+    <nav class="rail__nav" id="menu" aria-label="Main">
+      <a href="index.html" class="rail__link" data-nav="home" data-i18n="nav.home">Home</a>
+      <a href="work.html" class="rail__link" data-nav="work" data-i18n="nav.work">Work</a>
+      <a href="about.html" class="rail__link" aria-current="page" data-nav="about" data-i18n="nav.about">About</a>
+      <a href="contact.html" class="rail__link" data-nav="contact" data-i18n="nav.contact">Contact</a>
+      <a href="contact.html" class="rail__start" data-i18n="cta.full">Start a project</a>
+    </nav>
+
+    <div class="rail__bottom">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" class="lang__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang__btn" data-lang="gu" aria-pressed="false">ગુ</button>
+      </div>
+      <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <a href="contact.html" class="fab" aria-label="Start a project">
+    <span><i data-i18n="cta.l1">Start a</i><i data-i18n="cta.l2">project</i></span>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+  </a>
+
+  <main id="main">
+
+    <!-- ============ PAGE HERO ============ -->
+    <section class="hero hero--page hero--about" id="top" data-nav="about">
+      <a href="index.html" class="hero__logo" aria-hidden="true" tabindex="-1"><img src="assets/logo.png" alt="" width="190" height="32"></a>
+      <div class="hero__split">
+        <div class="hero__text">
+          <p class="hero__kicker reveal" data-i18n="ab.kicker">About us</p>
+          <h1 class="hero__title reveal">
+            <span data-i18n="ab.t1">Small team.</span>
+            <span class="ink" data-i18n="ab.t2">Big waves.</span>
+          </h1>
+          <p class="hero__lead reveal" data-i18n="ab.lead">Midwave is a creative agency from Bhavnagar, Gujarat. We help ambitious businesses look better, sell better and grow online.</p>
+        </div>
+        <div class="portrait reveal">
+          <img src="assets/about/about-hero.jpg" width="900" height="1035" alt="Foxy Brews packaging, cups and menu designed by Midwave">
+          <p class="badge"><span data-i18n="ab.since">Since</span><b>2026</b></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section class="sec sec--cream" id="story" data-nav="about">
+      <div class="wrap">
+        <div class="story">
+          <figure class="story__img reveal">
+            <img loading="lazy" src="assets/about/about-work.jpg" width="1100" height="1265" alt="Work by Midwave: Mr. Cosmo cup, Koffeeco storefront, Sizzle Shack poster and a Shreenatham Jewellers post">
+          </figure>
+          <div class="story__txt reveal">
+            <p class="label" data-i18n="ab.slabel">(01) Our story</p>
+            <h2 class="h2" data-i18n="ab.stitle">We started with one simple idea</h2>
+            <p data-i18n="ab.sp1">Most businesses do not need more noise. They need a clear brand, a website that works and marketing that brings in the right people.</p>
+            <p data-i18n="ab.sp2">Midwave started in 2026 in Bhavnagar with one simple idea: creative work, powered by AI and built for growth. We are a small, focused team working with startups, shops and growing companies.</p>
+          </div>
+        </div>
+
+        <ul class="numbers reveal">
+          <li><strong data-count="8" data-suffix="+">8+</strong><span data-i18n="stats.projects">Brands designed</span></li>
+          <li><strong data-count="4" data-suffix="">4</strong><span data-i18n="stats.clients">Industries served</span></li>
+          <li><strong>2026</strong><span data-i18n="stats.years">Year founded</span></li>
+          <li><strong>5.0<span class="star" aria-hidden="true">★</span></strong><span data-i18n="stats.retention">Google rating</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ VALUES ============ -->
+    <section class="sec sec--cream sec--flush" id="values" data-nav="about">
+      <div class="wrap">
+        <div class="sec__head reveal">
+          <p class="label" data-i18n="ab.vlabel">(02) What we believe</p>
+          <h2 class="h2" data-i18n="ab.vtitle">Four things we never compromise on</h2>
+        </div>
+        <ul class="values">
+          <li class="value reveal">
+            <span class="value__no">01</span>
+            <h3 data-i18n="ab.v1t">Keep it simple</h3>
+            <p data-i18n="ab.v1d">Clear design beats clever design. We remove anything that gets in the way.</p>
+          </li>
+          <li class="value reveal">
+            <span class="value__no">02</span>
+            <h3 data-i18n="ab.v2t">Be honest</h3>
+            <p data-i18n="ab.v2d">We tell you plainly what will work and what will not.</p>
+          </li>
+          <li class="value reveal">
+            <span class="value__no">03</span>
+            <h3 data-i18n="ab.v3t">Measure everything</h3>
+            <p data-i18n="ab.v3d">Good design should show up in your numbers.</p>
+          </li>
+          <li class="value reveal">
+            <span class="value__no">04</span>
+            <h3 data-i18n="ab.v4t">Work as one team</h3>
+            <p data-i18n="ab.v4d">You talk directly to the people doing the work.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ TEAM ============ -->
+    <section class="sec sec--ink" id="team" data-nav="about">
+      <div class="wrap">
+        <div class="sec__head reveal">
+          <p class="label" data-i18n="ab.tlabel">(03) The founder</p>
+          <h2 class="h2" data-i18n="ab.ttitle">The person behind Midwave</h2>
+        </div>
+        <div class="founder reveal">
+          <div class="member__img founder__img">
+            <img loading="lazy" src="assets/team/abhi-rathod.jpg" width="640" height="811" alt="Abhi Rathod, founder of Midwave">
+          </div>
+          <div class="founder__txt">
+            <h3 class="founder__name">Abhi Rathod</h3>
+            <p class="founder__role" data-i18n="ab.r1">Founder &amp; Brand Designer</p>
+            <p class="founder__bio" data-i18n="ab.fbio">Abhi Rathod is a graphic designer and brand identity artist from Bhavnagar. Every Midwave project, from café brands to jewellery campaigns, is shaped by Abhi, from the first sketch to the final file.</p>
+            <div class="socials socials--dark">
+              <a href="https://www.instagram.com/midwave.co/" target="_blank" rel="noopener">Instagram</a>
+              <a href="https://www.linkedin.com/company/midwave-co/" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="sec sec--cream" id="process" data-nav="about">
+      <div class="wrap">
+        <div class="sec__head reveal">
+          <p class="label" data-i18n="ab.plabel">(04) How we work</p>
+          <h2 class="h2" data-i18n="process.title">From first call to launch</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal"><span class="step__no">01</span><h3 data-i18n="process.1t">Discover</h3><p data-i18n="process.1d">We learn your business, your customers and your goals.</p></li>
+          <li class="step reveal"><span class="step__no">02</span><h3 data-i18n="process.2t">Design</h3><p data-i18n="process.2d">We shape the look and feel and share it with you early.</p></li>
+          <li class="step reveal"><span class="step__no">03</span><h3 data-i18n="process.3t">Build</h3><p data-i18n="process.3d">We develop it fast, test it well and keep you updated.</p></li>
+          <li class="step reveal"><span class="step__no">04</span><h3 data-i18n="process.4t">Grow</h3><p data-i18n="process.4d">We launch, measure the results and keep improving.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="sec sec--blue cta" data-nav="about">
+      <div class="wrap cta__in reveal">
+        <h2 class="giant giant--md" data-i18n="ab.cta.t">Want to work with us?</h2>
+        <div>
+          <p data-i18n="ab.cta.d">Tell us about your business and goals. We will suggest the best next step.</p>
+          <a href="contact.html" class="btn btn--white" data-i18n="hero.cta1">Start a project</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="foot">
+    <div class="wrap">
+      <img class="foot__logo" src="assets/logo.png" alt="Midwave" width="520" height="88">
+      <div class="foot__info">
+        <div>
+          <p class="foot__k" data-i18n="contact.address">Address</p>
+          <a href="https://www.google.com/maps?cid=1865373041319327413" target="_blank" rel="noopener" data-i18n="contact.addr">Shop No. F8, Bapa Sitaram Heights, Near Shakti Mata Temple, Kaliyabid, Bhavnagar, Gujarat 364002</a>
+        </div>
+        <div>
+          <p class="foot__k" data-i18n="nav.contact">Contact</p>
+          <a href="mailto:hello.midwave@gmail.com">hello.midwave@gmail.com</a>
+          <a href="tel:+919974742545">+91 99747 42545</a>
+          <a href="https://wa.me/919974742545" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+        <div>
+          <p class="foot__k" data-i18n="ct.social">Follow us</p>
+          <a href="https://www.instagram.com/midwave.co/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.linkedin.com/company/midwave-co/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="foot__row">
+        <p data-i18n="foot.t">Brands, websites and campaigns that make waves.</p>
+        <nav aria-label="Footer">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="work.html" data-i18n="nav.work">Work</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+          <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <p>© <span id="year">2026</span> Midwave. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
